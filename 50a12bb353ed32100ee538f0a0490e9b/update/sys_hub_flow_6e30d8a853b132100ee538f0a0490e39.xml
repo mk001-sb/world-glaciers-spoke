@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_hub_flow">
+    <sys_hub_flow action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>false</active>
+        <annotation/>
+        <attributes>labelCacheCleanUpExecuted=true</attributes>
+        <authored_on_release_version>28100</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <compiler_build/>
+        <copied_from/>
+        <copied_from_name/>
+        <description>Flow to practice using a Data Stream Action.</description>
+        <display_name_after_preview/>
+        <flow_priority>MEDIUM</flow_priority>
+        <generation_source/>
+        <internal_name>glaciers_latlong</internal_name>
+        <label_cache>[{"name":"45a58db6-4215-403d-ba6e-fbffd83fbcad.glacier_record.ID","label":"1➛glacier record➛ID","reference":"","reference_display":"","type":"string","base_type":"string","parent_table_name":null,"column_name":"","choices":[{"label":null,"value":null,"order":0}],"usedInstances":{"8f292e4f-e2c1-4bf2-a9b9-4fff070f6e8d":["log_message"]},"attributes":{"":""}},{"name":"45a58db6-4215-403d-ba6e-fbffd83fbcad.glacier_record.Name","label":"1➛glacier record➛Name","reference":"","reference_display":"","type":"string","base_type":"string","parent_table_name":null,"column_name":"","choices":[{"label":null,"value":null,"order":0}],"usedInstances":{"8f292e4f-e2c1-4bf2-a9b9-4fff070f6e8d":["log_message"]},"attributes":{"":""}}]</label_cache>
+        <latest_snapshot/>
+        <master_snapshot/>
+        <master_snapshot_digest/>
+        <name>Glaciers LatLong</name>
+        <natlang/>
+        <outputs/>
+        <pre_compiled>false</pre_compiled>
+        <remote_trigger_id/>
+        <run_as>user</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <show_draft_actions>false</show_draft_actions>
+        <show_triggered_flows>false</show_triggered_flows>
+        <status>draft</status>
+        <substatus/>
+        <sys_class_name>sys_hub_flow</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-12-10 07:18:53</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>6e30d8a853b132100ee538f0a0490e39</sys_id>
+        <sys_mod_count>7</sys_mod_count>
+        <sys_name>Glaciers LatLong</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="World Glaciers Spoke" source="x_1838095_world_0">50a12bb353ed32100ee538f0a0490e9b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="World Glaciers Spoke">50a12bb353ed32100ee538f0a0490e9b</sys_scope>
+        <sys_update_name>sys_hub_flow_6e30d8a853b132100ee538f0a0490e39</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-12-10 07:24:56</sys_updated_on>
+        <type>flow</type>
+        <updation_source/>
+        <version>2</version>
+        <version_record display_value="Created 2025-12-09 23:24:46">74919c6c53b132100ee538f0a0490e5f</version_record>
+    </sys_hub_flow>
+    <sys_translated_text action="delete_multiple" query="documentkey=6e30d8a853b132100ee538f0a0490e39"/>
+    <sys_variable_value action="delete_multiple" query="document_key=6e30d8a853b132100ee538f0a0490e39"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=6e30d8a853b132100ee538f0a0490e39"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=6e30d8a853b132100ee538f0a0490e39^sys_idNOT INee309ca853b132100ee538f0a0490eb0"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>6e30d8a853b132100ee538f0a0490e39</id>
+        <name>Glaciers LatLong</name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-12-10 07:18:53</sys_created_on>
+        <sys_id>ee309ca853b132100ee538f0a0490eb0</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-12-10 07:18:53</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=ee309ca853b132100ee538f0a0490eb0"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=6e30d8a853b132100ee538f0a0490e39"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=6e30d8a853b132100ee538f0a0490e39"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=6e30d8a853b132100ee538f0a0490e39"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=6e30d8a853b132100ee538f0a0490e39^sys_idNOT INe050dca853b132100ee538f0a0490e97"/>
+    <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="Glaciers LatLong">6e30d8a853b132100ee538f0a0490e39</flow>
+        <generation_source/>
+        <name>Run Once</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-12-10 07:19:17</sys_created_on>
+        <sys_id>e050dca853b132100ee538f0a0490e97</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-12-10 07:24:45</sys_updated_on>
+        <trigger_definition display_value="Run Once">0a76e504c32222002841b63b12d3aeac</trigger_definition>
+        <trigger_inputs>H4sIAAAAAAAA/3VTXU/bQBD8K+iejbEd2oLfKlCkSrRIJOIFIWvtWyen3od7HwET5b93z3bcqIDll5vdnZ2Zs5/2TEKNkpXsIegzo1nChPZoNch13yHhGyk4Vhw8Vl4opAYFmo7G9qz0NmDCWmvUGlUnqYmVLUhHoLEcLSvzLEvYDmTAVe9+cCIkBg0qUtugKxFXDnUCiqz4cp4X5/m3szwrs/hSlQtH1P3j1ERIsxWSW9SsfHpOWAeW+Hzctp/V3wn9+6NmESVcF9A2/PqyWRT0ZFlxdZnXXxd1XvAFIF7R1LtY/tfsP4snFu6m6VvCL9YjfhoIvnrUHPmc1rtMLQK/17KfO7bkbDSk4NWJN5yoLLZI7popmvlYTbGNcEtKYEXUjQ92TtGIBt2YC8cWgvQ3p9jYcN95QQkMIx5qeZw2Mij9a0yFzQQntxQcicAuGo3SJx/tamteHo4ql0IPqUxFaRqQ8wm8t6IOPurZM5SoiKhS0HVCb6rOmp0YhkmLSoeLSFtpXmipExudQhOFp5QrpEvCbwf4EayILn4SDQ0fEuZ6dyPBuX9eKMTqT4hKRmeTh2qM4TB/kkuBcvqkXWNF57/Tyt3xHzg8/wXKMJj4XwMAAA==</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>run_once</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=6e30d8a853b132100ee538f0a0490e39^sys_idNOT IN17f0582c53b132100ee538f0a0490ec0,ebd0142c53b132100ee538f0a0490ee0"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Log">5bc1bcc6531003003bf1d9109ec587d4</action_type>
+        <action_type_parent/>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot/>
+        <display_text/>
+        <flow display_value="Glaciers LatLong">6e30d8a853b132100ee538f0a0490e39</flow>
+        <generation_source/>
+        <order>2</order>
+        <parent_ui_id>45a58db6-4215-403d-ba6e-fbffd83fbcad</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-12-10 07:22:12</sys_created_on>
+        <sys_id>17f0582c53b132100ee538f0a0490ec0</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_scope display_value="World Glaciers Spoke">50a12bb353ed32100ee538f0a0490e9b</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-12-10 07:23:29</sys_updated_on>
+        <ui_id>8f292e4f-e2c1-4bf2-a9b9-4fff070f6e8d</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VUW2vbMBT+K0HPdoiTuJe8jWYdhV5ghe6hK0aWjhOBLHmSnDYL/u87spXEa8NoWB8GA7+cz985Ot+5PW6I4GRG0pwlOWMn6SQZjSb45UXCz5PRObD07JSfkogoWgIypV5kElYgEVpRWXtMqEKjyYWtJF0/BPSqQ9lSSG5AkdnjU0QqajCOA0Nmm1e/3puIpDm+PiPXIYsDibl15SG21IJBsK+D28UW1Ib7NEYRgRcHigO+X1BpISIlVZw6bdY7xADld0rugaVQDqMRT36x4ie+Nx15XgGoiEH3b2dmoTgdXMypo/fO1MzVJlC7ZC3WYrOTGMeDW61gEMe9avdSb6I9N5T7VU8CM+kzv1GjhFr0yM+I7MnjPvmzMdr0qBDswJ002DkOBa2luzheQfJuBeNjFEyOUDD1Crri31VOaJxGkviZobnctkbLulS33ZyRnd6HV+PfofODW1BbHAGo/Jj5uQlDVNwv9fPX7YxcCtVmFH5KzajcWdQ5I/La+fpuCEgoMVBW0qrCQmSV0SvROmOy5XAh0RgWUj/jo1Ys1JAyL22IU02Hl4jPW/iBGuFl3mAYdG4iYtf2QlJr92JxhLMftc+kkx40ZG2hWhdmROU+4QMrCOn68rfrPJ78aZ0h/X19S7CWLqDXqy+SMgFmcDUffK/RnQ82m2lK0zOen8TTcZLGUwTjnJ5AXORFwc8mRc4oxwq0jpkBhn0eXs2bJhp4UX8Xx0domre37p/N87jr+452bbfqZtergw0MF9ji0LZ72r/A91twewQ+7AKP0/RjTvCho/b2TBx1Jf6/I/D0Cx7Wm6heCAAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=17f0582c53b132100ee538f0a0490ec0"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="World Glaciers - LatLong">fbdf8c6853b132100ee538f0a0490efa</action_type>
+        <action_type_parent/>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot/>
+        <display_text/>
+        <flow display_value="Glaciers LatLong">6e30d8a853b132100ee538f0a0490e39</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-12-10 07:21:41</sys_created_on>
+        <sys_id>ebd0142c53b132100ee538f0a0490ee0</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_scope display_value="World Glaciers Spoke">50a12bb353ed32100ee538f0a0490e9b</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-12-10 07:22:02</sys_updated_on>
+        <ui_id>45a58db6-4215-403d-ba6e-fbffd83fbcad</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+2TUU/bMBDHv0rl56RymqRJ+4ZAnSZtYxobLwhFjn1uLblJsJ1Ch/juO5OkrQZjVOIJ0af677vL7873v7onSpA54TlIzqd5GpdRPIkoBUjjXFJGkxmFSUoCUrE1YGTDlmALVxdLcKhumG69HON/oWyj2fbyQOIrpYWBisyvrgPMNVjEgSHz+7+uXkuhWQkaQ797jJGrRx3G83Bu23jVOqOqZX/+0he4GMTaCA8UBwTuHFQCkEQybSEga1YJ5mqzJXNnWhQMMHFe6e0uYqUqh8WIj72z6jd+LqeU+kgJ2ByH7nZ3LPohdbI8Y44hSctda/pQvqoVB9uNRYBkrXanh1oXcN44VVddimOlHrJr3a6rb904yK7A8CaotBYhoPGdeva+EXmxqm9/DJQLVT0Opb/UNWd6d2IOR1e2zvPck1b9fG6qoGGN9Ys1axpUisbUG/VYExHX46XGw1jq+hZZrFpWY8Z9P2OcNxsvUD97lC+ZUb65r1gGk4P+c4eP2qpflbpp4bPfICY4rg3Pw2lWpmEiaBbOEpGEk0jGcTSNQciUPATEbu2pZtbuB4UvVNy0vs1ubP2Aim7GPoUb1bgTxNxAP4uHYLAPfWlxo3i/oUvNuAJjC2yn8Ot64KHkqYeS4z30f5TBQ596lhGyjHqWFzCPcdPkw03vwE15ij9gZZiVEt3EIQvzOBVhKhKQcV7GGb7I27tJSvHCCtNyv6ZSGeuKflkPnBTNKH1qpl49zk+vgBn8tPA0oz3NPyCP8VH04aN34KNJmk6zZDYJ85TNwmRKZViWMxpyNs15VEZZLMs39NH1H5xF/1PWCQAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=ebd0142c53b132100ee538f0a0490ee0"/>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=6e30d8a853b132100ee538f0a0490e39"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=6e30d8a853b132100ee538f0a0490e39"/>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=6e30d8a853b132100ee538f0a0490e39"/>
+    <sys_hub_flow_variable action="delete_multiple" query="model=6e30d8a853b132100ee538f0a0490e39"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_6e30d8a853b132100ee538f0a0490e39"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_6e30d8a853b132100ee538f0a0490e39"/>
+    <sys_flow_trigger_plan action="delete_multiple" query="plan_id=6e30d8a853b132100ee538f0a0490e39"/>
+    <sys_flow_subflow_plan action="delete_multiple" query="plan_id=6e30d8a853b132100ee538f0a0490e39"/>
+</record_update>
